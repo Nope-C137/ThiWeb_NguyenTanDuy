@@ -1,0 +1,102 @@
+body{
+  background-color: black;
+}
+
+.container {
+  width: 1000px;
+  height: 540px;
+  font-size: 13px;
+  font-family: tahoma;
+  margin: 0px auto;
+}
+
+.menutop {
+  background-color: rgb(255, 0, 238);
+  height: 40px;
+  width: auto;
+}
+.menutop li {
+  list-style-type: none;
+  display: flex;
+  float: left;
+}
+
+.menutop ul {
+  padding: 0px;
+  margin: 0px;
+}
+
+.menutop li a {
+  text-decoration: none;
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  border-right: 1px solid #f1f1f1;
+  padding: 10px 15px 11px 15px;
+  float: left;
+}
+
+.menutop li a:hover {
+  color: white;
+  font-weight: bold;
+  background-color: rgb(243, 73, 73);
+  font-size: 16px;
+}
+
+.menutop li a:active {
+  color: darkblue;
+}
+
+.banner {
+  height: 280px;
+  width: 1000px;
+}
+
+#id {
+  border-right: 0px;
+}
+
+#ykien{
+  height: 100px;
+  width: auto;
+}
+
+.detail {
+  text-align: center;
+  line-height: 40px;
+  border-left: 4px rgb(73, 63, 86) solid;
+  border-right: 4px rgb(73, 63, 86) solid;
+
+}
+.detail h2 {
+  color: rgb(255, 0, 238);
+}
+.gopy {
+  width: 100px;
+  height: 20px;
+  background-color: rgb(240, 134, 233);
+  padding: 5px;
+  margin: 10px 0px 20px 450px;
+  color: white;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+}
+.gopy a {
+  text-decoration: none;
+  color: white;
+}
+.gopy a:hover {
+  color: rgb(243, 73, 73);
+}
+form {
+  font-size: 14px;
+  color: white;
+}
+.footer {
+  width: 940px;
+  float: left;
+  background-color: rgb(73, 63, 86);
+  color: white;
+  padding: 10px 30px;
+}
